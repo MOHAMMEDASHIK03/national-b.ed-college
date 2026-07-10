@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>National College of Education – Shaping Future Educators</title>
+  <meta name="description" content="National College of Education, Ayyampudur, Salem – NCTE Approved, TNTEU Affiliated. B.Ed & M.Ed programs shaping tomorrow's educators.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ===== LOADER ===== -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">
+      <img src="https://www.nationalbedcollege.in/images/logo.png" alt="National College of Education" onerror="this.style.display='none'; document.getElementById('loader-text').style.display='block'"/>
+      <div id="loader-text" style="display:none; color:#C9A84C; font-family:'Playfair Display',serif; font-size:1.2rem; font-weight:700;">NCE</div>
+    </div>
+    <div class="loader-bar"><div class="loader-progress"></div></div>
+    <p class="loader-caption">Shaping Future Educators</p>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <img src="/b.ed_logo-removebg-preview.png" alt="NCE Logo" class="nav-logo" onerror="this.outerHTML='<div class=nav-logo-fallback>NCE</div>'"/>
+      <div class="brand-text">
+        <span class="brand-name">National College of Education</span>
+        <span class="brand-sub">Ayyampudur, Salem</span>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="hamburger-icon"><span></span><span></span><span></span></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item dropdown mega-dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Academics</a>
+          <div class="dropdown-menu mega-menu">
+            <div class="row g-0">
+              <div class="col-md-4 mega-col">
+                <h6 class="mega-title">Programs</h6>
+                <a href="#courses" class="mega-link"><i class="fas fa-graduation-cap"></i> B.Ed Program</a>
+                <a href="#courses" class="mega-link"><i class="fas fa-user-graduate"></i> M.Ed Program</a>
+              </div>
+              <div class="col-md-4 mega-col">
+                <h6 class="mega-title">Resources</h6>
+                <a href="#" class="mega-link"><i class="fas fa-book"></i> Library</a>
+                <a href="#" class="mega-link"><i class="fas fa-laptop"></i> Computer Lab</a>
+                <a href="#" class="mega-link"><i class="fas fa-brain"></i> Psychology Lab</a>
+              </div>
+              <div class="col-md-4 mega-col">
+                <h6 class="mega-title">Activities</h6>
+                <a href="#campus" class="mega-link"><i class="fas fa-theater-masks"></i> Cultural Events</a>
+                <a href="#campus" class="mega-link"><i class="fas fa-hands-helping"></i> NSS</a>
+                <a href="#campus" class="mega-link"><i class="fas fa-running"></i> Sports</a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#faculty">Faculty</a></li>
+        <li class="nav-item"><a class="nav-link" href="#infrastructure">Campus</a></li>
+        <li class="nav-item"><a class="nav-link" href="#placement">Placements</a></li>
+        <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-2">
+          <a href="#admission" class="btn btn-gold-nav">Apply Now</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-slides">
+    <div class="hero-slide active" style="background-image:url('/hero1.png')"></div>
+    <div class="hero-slide" style="background-image:url('/hero2.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1920&q=85')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=1920&q=85')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="container">
+      <div class="hero-badge reveal-up">NCTE Approved &nbsp;|&nbsp; TNTEU Affiliated &nbsp;|&nbsp; Est. 2016</div>
+      <h1 class="hero-title reveal-up">Shaping Future<br/><em>Educators</em> with Excellence</h1>
+      <p class="hero-sub reveal-up">National College of Education – Empowering Tomorrow's Teachers Through<br class="d-none d-lg-block"/> Quality Education and Innovation</p>
+      <div class="hero-actions reveal-up">
+        <a href="#admission" class="btn btn-hero-primary">Apply Now <i class="fas fa-arrow-right ms-2"></i></a>
+        <a href="#about" class="btn btn-hero-outline">Explore More</a>
+      </div>
+      <div class="hero-stats reveal-up">
+        <div class="hstat"><span class="hstat-num" data-target="500">0</span><span class="hstat-plus">+</span><span class="hstat-lbl">Students</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num" data-target="30">0</span><span class="hstat-plus">+</span><span class="hstat-lbl">Expert Faculty</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num" data-target="8">0</span><span class="hstat-plus"></span><span class="hstat-lbl">Years Legacy</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num" data-target="95">0</span><span class="hstat-plus">%</span><span class="hstat-lbl">Placement Rate</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-nav">
+    <button class="hero-dot active" data-slide="0"></button>
+    <button class="hero-dot" data-slide="1"></button>
+    <button class="hero-dot" data-slide="2"></button>
+    <button class="hero-dot" data-slide="3"></button>
+  </div>
+  <div class="hero-scroll-indicator"><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- ===== MARQUEE STRIP ===== -->
+<div class="marquee-strip">
+  <div class="marquee-inner">
+    <span><i class="fas fa-star"></i> NCTE Approved Institution</span>
+    <span><i class="fas fa-award"></i> TNTEU Affiliated</span>
+    <span><i class="fas fa-graduation-cap"></i> B.Ed & M.Ed Programs</span>
+    <span><i class="fas fa-users"></i> Experienced Faculty</span>
+    <span><i class="fas fa-book-open"></i> Modern Library</span>
+    <span><i class="fas fa-laptop-code"></i> Smart Classrooms</span>
+    <span><i class="fas fa-chalkboard-teacher"></i> Teacher Training Excellence</span>
+    <span><i class="fas fa-star"></i> NCTE Approved Institution</span>
+    <span><i class="fas fa-award"></i> TNTEU Affiliated</span>
+    <span><i class="fas fa-graduation-cap"></i> B.Ed & M.Ed Programs</span>
+    <span><i class="fas fa-users"></i> Experienced Faculty</span>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section-pad">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal-left">
+        <div class="about-img-grid">
+          <img src="/banner.jpg" alt="Campus" class="about-img about-img-1"/>
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=400&q=80" alt="Students" class="about-img about-img-2"/>
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=400&q=80" alt="Classroom" class="about-img about-img-3"/>
+          <div class="about-badge-float">
+            <span class="af-year">2016</span>
+            <span class="af-text">Est.</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal-right">
+        <div class="section-eyebrow">About Us</div>
+        <h2 class="section-title">A Legacy of <em>Educational Excellence</em></h2>
+        <p class="section-lead">National College of Education, nestled in Ayyampudur, Kolathur, Salem, has been a cornerstone of teacher education since 2016 — nurturing dedicated, competent, and compassionate educators for Tamil Nadu and beyond.</p>
+
+        <div class="vm-tabs">
+          <button class="vm-tab active" data-tab="vision">Our Vision</button>
+          <button class="vm-tab" data-tab="mission">Our Mission</button>
+          <button class="vm-tab" data-tab="overview">Overview</button>
+        </div>
+        <div class="vm-content">
+          <div class="vm-panel active" id="tab-vision">
+            <p>To be a premier institution that transforms passionate individuals into inspired, innovative educators who shape society through knowledge, values, and excellence in teaching.</p>
+          </div>
+          <div class="vm-panel" id="tab-mission">
+            <ul class="vm-list">
+              <li><i class="fas fa-check-circle"></i> Provide quality teacher education aligned with national standards</li>
+              <li><i class="fas fa-check-circle"></i> Foster critical thinking, research, and pedagogical innovation</li>
+              <li><i class="fas fa-check-circle"></i> Develop value-driven educators with strong professional ethics</li>
+              <li><i class="fas fa-check-circle"></i> Strengthen community outreach through NSS and social programs</li>
+            </ul>
+          </div>
+          <div class="vm-panel" id="tab-overview">
+            <p>Affiliated with <strong>Tamil Nadu Teachers Education University (TNTEU)</strong> and approved by <strong>NCTE</strong>, we offer B.Ed and M.Ed programs within a vibrant campus environment equipped with modern labs, a well-stocked library, and experienced faculty dedicated to holistic development.</p>
+          </div>
+        </div>
+
+        <div class="row g-3 mt-3">
+          <div class="col-6 col-md-3">
+            <div class="counter-card">
+              <span class="cc-num" data-target="500">0</span><span class="cc-plus">+</span>
+              <span class="cc-lbl">Students</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="counter-card">
+              <span class="cc-num" data-target="30">0</span><span class="cc-plus">+</span>
+              <span class="cc-lbl">Faculty</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="counter-card">
+              <span class="cc-num" data-target="400">0</span><span class="cc-plus">+</span>
+              <span class="cc-lbl">Alumni</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="counter-card">
+              <span class="cc-num" data-target="95">0</span><span class="cc-plus">%</span>
+              <span class="cc-lbl">Placements</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COURSES ===== -->
+<section id="courses" class="section-pad bg-light-section">
+  <div class="container">
+    <div class="text-center mb-5 reveal-up">
+      <div class="section-eyebrow">Academic Programs</div>
+      <h2 class="section-title">Courses <em>Offered</em></h2>
+      <p class="section-desc">World-class teacher education programs designed to build competent, confident, and compassionate educators.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <!-- B.Ed Card -->
+      <div class="col-lg-5 col-md-6 reveal-up">
+        <div class="course-card">
+          <div class="course-card-img">
+            <img src="/ourcpurs.jpg" alt="B.Ed Program"/>
+            <div class="course-tag">Undergraduate</div>
+          </div>
+          <div class="course-card-body">
+            <h3 class="course-name">Bachelor of Education <span class="course-abbr">B.Ed</span></h3>
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 2 Years</span>
+              <span><i class="fas fa-user-graduate"></i> Any Degree Graduate</span>
+            </div>
+            <ul class="course-highlights">
+              <li><i class="fas fa-check"></i> NCTE & TNTEU Approved Curriculum</li>
+              <li><i class="fas fa-check"></i> Internship in Premier Schools</li>
+              <li><i class="fas fa-check"></i> Psychology & Teaching Labs</li>
+              <li><i class="fas fa-check"></i> Placement Assistance Provided</li>
+            </ul>
+            <a href="#admission" class="btn btn-course">Apply Now <i class="fas fa-arrow-right ms-2"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- M.Ed Card -->
+      <div class="col-lg-5 col-md-6 reveal-up">
+        <div class="course-card course-card-gold">
+          <div class="course-card-img">
+            <img src="/ourcours2.jpg" alt="M.Ed Program"/>
+            <div class="course-tag course-tag-gold">Postgraduate</div>
+          </div>
+          <div class="course-card-body">
+            <h3 class="course-name">Master of Education <span class="course-abbr">M.Ed</span></h3>
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 2 Years</span>
+              <span><i class="fas fa-user-graduate"></i> B.Ed Graduates</span>
+            </div>
+            <ul class="course-highlights">
+              <li><i class="fas fa-check"></i> Advanced Educational Research</li>
+              <li><i class="fas fa-check"></i> Specialization in Pedagogy</li>
+              <li><i class="fas fa-check"></i> Dissertation & Project Work</li>
+              <li><i class="fas fa-check"></i> Lectureship Career Guidance</li>
+            </ul>
+            <a href="#admission" class="btn btn-course btn-course-gold">Apply Now <i class="fas fa-arrow-right ms-2"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE ===== -->
+<section id="why" class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5 reveal-up">
+      <div class="section-eyebrow">Our Strengths</div>
+      <h2 class="section-title">Why Choose <em>National College</em></h2>
+      <p class="section-desc">We are committed to providing a transformative educational experience that prepares tomorrow's educators today.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-certificate"></i></div>
+          <h5>NCTE Approved</h5>
+          <p>Nationally recognized approval ensuring quality standards in teacher education.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-university"></i></div>
+          <h5>TNTEU Affiliated</h5>
+          <p>Affiliated with Tamil Nadu Teachers Education University for academic credibility.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <h5>Expert Faculty</h5>
+          <p>Highly qualified, experienced educators dedicated to student success.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-laptop"></i></div>
+          <h5>Smart Classrooms</h5>
+          <p>Technology-integrated classrooms for modern, interactive learning experiences.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-book-open"></i></div>
+          <h5>Rich Library</h5>
+          <p>Extensive collection of academic books, journals, and digital resources.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-school"></i></div>
+          <h5>Practical Training</h5>
+          <p>Real classroom internships in reputed schools for hands-on teaching practice.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-briefcase"></i></div>
+          <h5>Placement Support</h5>
+          <p>Dedicated placement cell connecting graduates with schools and institutions.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-star"></i></div>
+          <h5>Student Development</h5>
+          <p>NSS, cultural events, sports, and workshops for holistic personal growth.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INFRASTRUCTURE ===== -->
+<section id="infrastructure" class="section-pad bg-dark-section">
+  <div class="container">
+    <div class="text-center mb-5 reveal-up">
+      <div class="section-eyebrow gold-eyebrow">Our Campus</div>
+      <h2 class="section-title white-title">World-Class <em>Infrastructure</em></h2>
+      <p class="section-desc text-white-50">Modern facilities designed to inspire learning and foster academic excellence.</p>
+    </div>
+    <div class="infra-grid reveal-up">
+      <div class="infra-item infra-large">
+        <img src="/library.png" alt="Library"/>
+        <div class="infra-overlay"><h5>Library</h5><p>5000+ volumes & digital access</p></div>
+      </div>
+      <div class="infra-item">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&q=80" alt="Computer Lab"/>
+        <div class="infra-overlay"><h5>Computer Lab</h5><p>Latest hardware & software</p></div>
+      </div>
+      <div class="infra-item">
+        <img src="/psyco lab.jpg" alt="Psychology Lab"/>
+        <div class="infra-overlay"><h5>Psychology Lab</h5><p>Equipped for student counseling</p></div>
+      </div>
+      <div class="infra-item">
+        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=500&q=80" alt="Seminar Hall"/>
+        <div class="infra-overlay"><h5>Seminar Hall</h5><p>300-seat modern auditorium</p></div>
+      </div>
+      <div class="infra-item infra-large">
+        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=80" alt="Smart Classroom"/>
+        <div class="infra-overlay"><h5>Smart Classrooms</h5><p>Interactive projectors & WiFi</p></div>
+      </div>
+      <div class="infra-item">
+        <img src="/greencampus.jpg" alt="Campus"/>
+        <div class="infra-overlay"><h5>Green Campus</h5><p>Eco-friendly learning spaces</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRINCIPAL MESSAGE ===== -->
+<section id="principal" class="section-pad">
+  <div class="container">
+    <div class="principal-wrapper reveal-up">
+      <div class="principal-img-side">
+        <img src="/princiapal.png" alt="Principal"/>
+        <div class="principal-badge">
+          <i class="fas fa-quote-left"></i>
+          <span>Principal's Message</span>
+        </div>
+      </div>
+      <div class="principal-content">
+        <div class="section-eyebrow">From the Desk of</div>
+        <h2 class="section-title">The <em>Principal</em></h2>
+        <div class="principal-quote">"Education is the most powerful weapon you can use to change the world."</div>
+        <p>Welcome to National College of Education — a place where passion meets purpose. Our institution stands as a beacon of teacher education excellence in the Salem region, committed to producing educators who are not just knowledgeable, but transformative.</p>
+        <p>At NCE, we believe every student is a potential change-maker. Through rigorous academic training, practical internships, and value-based education, we prepare our students to lead classrooms, inspire communities, and shape the future of India.</p>
+        <div class="principal-sig">
+          <strong>Dr. R.RAJA</strong>
+          <span>Ph.D. | Principal, National College of Education</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FACULTY ===== -->
+<section id="faculty" class="section-pad bg-light-section">
+  <div class="container">
+    <div class="text-center mb-5 reveal-up">
+      <div class="section-eyebrow">Our Team</div>
+      <h2 class="section-title">Meet Our <em>Faculty</em></h2>
+      <p class="section-desc">Dedicated educators with decades of combined experience in teacher training and academic research.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="faculty-card">
+          <div class="faculty-img"><img src="/princiapal.png" alt="Faculty"/></div>
+          <div class="faculty-info">
+            <h6>Dr.R.RAJA</h6>
+            <span>Ph.D Education</span>
+            <p>Principal</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="faculty-card">
+          <div class="faculty-img"><img src="/eng prof.png" alt="Faculty"/></div>
+          <div class="faculty-info">
+            <h6>Mr. B. BASAPPA CHALAKOPPA </h6>
+            <span>Ph.D. English, NET.,SLET</span>
+            <p>English Professor</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="faculty-card">
+          <div class="faculty-img"><img src="/history proff.png" alt="Faculty"/></div>
+          <div class="faculty-info">
+            <h6>Dr. B. BASAVARAJ JAMADAR </h6>
+            <span>Ph.D. History,NET.,SLET </span>
+            <p>History Professor</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="faculty-card">
+          <div class="faculty-img"><img src="/maths proff.png" alt="Faculty"/></div>
+          <div class="faculty-info">
+            <h6>Mrs. N. VASAVI </h6>
+            <span>M.Sc., M.Ed. Mathematics</span>
+            <p>Mathematics Professor</p>
+          </div>
+        </div>
+      </div>
+       <div class="col-lg-3 col-md-4 col-sm-6 reveal-up">
+        <div class="faculty-card">
+          <div class="faculty-img"><img src="/chemistry proff.png" alt="Faculty"/></div>
+          <div class="faculty-info">
+            <h6>Mr. A. SURESH </h6>
+            <span>M.Sc., M.Ed.</span>
+            <p>Chemistry Professor</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CAMPUS LIFE ===== -->
+<section id="campus" class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5 reveal-up">
+      <div class="section-eyebrow">Beyond Academics</div>
+      <h2 class="section-title">Campus <em>Life</em></h2>
+      <p class="section-desc">Vibrant campus activities that shape well-rounded, confident future educators.</p>
+    </div>
+    <div class="campus-grid reveal-up">
+      <div class="campus-item campus-tall">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&q=80" alt="Cultural Events"/>
+        <div class="campus-overlay">
+          <i class="fas fa-theater-masks"></i>
+          <h5>Cultural Events</h5>
+        </div>
+      </div>
+      <div class="campus-item">
+        <img src="https://images.unsplash.com/photo-1559223607-a43c990c692c?w=400&q=80" alt="NSS"/>
+        <div class="campus-overlay">
+          <i class="fas fa-hands-helping"></i>
+          <h5>NSS Activities</h5>
+        </div>
+      </div>
+      <div class="campus-item">
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=400&q=80" alt="Sports"/>
+        <div class="campus-overlay">
+          <i class="fas fa-running"></i>
+          <h5>Sports & Athletics</h5>
+        </div>
+      </div>
+      <div class="campus-item campus-tall">
+        <img src="https://images.unsplash.com/photo-1559223607-a43c990c692c?w=500&q=80" alt="Workshops"/>
+        <div class="campus-overlay">
+          <i class="fas fa-tools"></i>
+          <h5>Workshops</h5>
+        </div>
+      </div>
+      <div class="campus-item">
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=400&q=80" alt="Seminars"/>
+        <div class="campus-overlay">
+          <i class="fas fa-chalkboard"></i>
+          <h5>Seminars</h5>
+        </div>
+      </div>
+      <div class="campus-item">
+        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400&q=80" alt="Tours"/>
+        <div class="campus-overlay">
+          <i class="fas fa-bus"></i>
+          <h5>Educational Tours</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PLACEMENT ===== -->
+<section id="placement" class="section-pad bg-dark-section">
+  <div class="container">
+    <div class="text-center mb-5 reveal-up">
+      <div class="section-eyebrow gold-eyebrow">Career Success</div>
+      <h2 class="section-title white-title">Placement & <em>Career Support</em></h2>
+      <p class="section-desc text-white-50">Our dedicated placement cell bridges the gap between education and employment.</p>
+    </div>
+    <div class="row g-4 mb-5">
+      <div class="col-lg-3 col-md-6 reveal-up">
+        <div class="placement-stat">
+          <div class="ps-icon"><i class="fas fa-school"></i></div>
+          <div class="ps-num" data-target="50">0</div>
+          <div class="ps-plus">+</div>
+          <div class="ps-lbl">School Partners</div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 reveal-up">
+        <div class="placement-stat">
+          <div class="ps-icon"><i class="fas fa-user-tie"></i></div>
+          <div class="ps-num" data-target="95">0</div>
+          <div class="ps-plus">%</div>
+          <div class="ps-lbl">Placement Rate</div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 reveal-up">
+        <div class="placement-stat">
+          <div class="ps-icon"><i class="fas fa-handshake"></i></div>
+          <div class="ps-num" data-target="200">0</div>
+          <div class="ps-plus">+</div>
+          <div class="ps-lbl">Placed Alumni</div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 reveal-up">
+        <div class="placement-stat">
+          <div class="ps-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <div class="ps-num" data-target="20">0</div>
+          <div class="ps-plus">+</div>
+          <div class="ps-lbl">Training Workshops</div>
+        </div>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-3 col-6 reveal-up">
+        <div class="placement-feature">
+          <i class="fas fa-search"></i>
+          <span>Job Assistance</span>
+        </div>
+      </div>
+      <div class="col-md-3 col-6 reveal-up">
+        <div class="placement-feature">
+          <i class="fas fa-file-alt"></i>
+          <span>Resume Building</span>
+        </div>
+      </div>
+      <div class="col-md-3 col-6 reveal-up">
+        <div class="placement-feature">
+          <i class="fas fa-comments"></i>
+          <span>Interview Prep</span>
+        </div>
+      </div>
+      <div class="col-md-3 col-6 reveal-up">
+        <div class="placement-feature">
+          <i class="fas fa-network-wired"></i>
+          <span>School Network</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ADMISSION ===== -->
+<section id="admission" class="section-pad admission-section">
+  <div class="container">
+    <div class="admission-wrapper reveal-up">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <div class="section-eyebrow gold-eyebrow">Admissions Open 2026–27</div>
+          <h2 class="section-title white-title">Begin Your Journey as<br/><em>Tomorrow's Educator</em></h2>
+          <p class="text-white-75">Join our B.Ed or M.Ed programs and take the first step towards a rewarding career in education. Limited seats available — apply today!</p>
+          <div class="admission-steps">
+            <div class="astep"><span>1</span> Submit Application</div>
+            <div class="astep"><span>2</span> Document Verification</div>
+            <div class="astep"><span>3</span> Counselling</div>
+            <div class="astep"><span>4</span> Admission Confirmed</div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="admission-form-card">
+            <h4>Quick Enquiry</h4>
+            <input type="text" class="adm-input" placeholder="Your Full Name"/>
+            <input type="tel" class="adm-input" placeholder="Mobile Number"/>
+            <input type="email" class="adm-input" placeholder="Email Address"/>
+            <select class="adm-input">
+              <option value="">Select Course</option>
+              <option>B.Ed</option>
+              <option>M.Ed</option>
+            </select>
+            <button class="btn btn-adm-submit">Submit Enquiry <i class="fas fa-paper-plane ms-2"></i></button>
+            <a href="#" class="btn btn-adm-download mt-2"><i class="fas fa-download me-2"></i> Download Prospectus</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials" class="section-pad bg-light-section">
+  <div class="container">
+    <div class="text-center mb-5 reveal-up">
+      <div class="section-eyebrow">Student Voices</div>
+      <h2 class="section-title">What Our <em>Students Say</em></h2>
+    </div>
+    <div class="testimonial-slider reveal-up">
+      <div class="tslide active">
+        <div class="tcard">
+          <div class="tcard-quote"><i class="fas fa-quote-left"></i></div>
+          <p>"National College of Education transformed me from a student to a confident educator. The faculty's guidance and the practical internship program prepared me thoroughly for my teaching career."</p>
+          <div class="tcard-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Student"/>
+            <div>
+              <strong>Priya Kumari</strong>
+              <span>B.Ed Graduate, 2023 | Teaching at Chennai Public School</span>
+            </div>
+          </div>
+          <div class="tcard-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        </div>
+      </div>
+      <div class="tslide">
+        <div class="tcard">
+          <div class="tcard-quote"><i class="fas fa-quote-left"></i></div>
+          <p>"The M.Ed program here broadened my research horizons. The library, experienced professors, and the academic environment are truly world-class. I am proud to be an NCE alumna."</p>
+          <div class="tcard-author">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b332b421?w=100&q=80" alt="Student"/>
+            <div>
+              <strong>Arun Babu</strong>
+              <span>M.Ed Graduate, 2024 | Lecturer, Government College</span>
+            </div>
+          </div>
+          <div class="tcard-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        </div>
+      </div>
+      <div class="tslide">
+        <div class="tcard">
+          <div class="tcard-quote"><i class="fas fa-quote-left"></i></div>
+          <p>"From day one, the college felt like home. Smart classrooms, supportive faculty, and extracurricular activities made my B.Ed journey unforgettable. Highly recommend NCE to all aspiring teachers."</p>
+          <div class="tcard-author">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80" alt="Student"/>
+            <div>
+              <strong>Lakshmi Devi</strong>
+              <span>B.Ed Student, 2024 Batch</span>
+            </div>
+          </div>
+          <div class="tcard-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        </div>
+      </div>
+      <div class="tslider-controls">
+        <button class="tslider-btn" id="tPrev"><i class="fas fa-arrow-left"></i></button>
+        <div class="tslider-dots">
+          <span class="tdot active"></span><span class="tdot"></span><span class="tdot"></span>
+        </div>
+        <button class="tslider-btn" id="tNext"><i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEWS ===== -->
+<section id="news" class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5 reveal-up">
+      <div class="section-eyebrow">Stay Updated</div>
+      <h2 class="section-title">Latest News <em>& Events</em></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 reveal-up">
+        <div class="news-card">
+          <div class="news-img">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&q=80" alt="Event"/>
+            <div class="news-date">15 Jan 2025</div>
+          </div>
+          <div class="news-body">
+            <span class="news-tag">Event</span>
+            <h5>Annual Day Celebration 2025</h5>
+            <p>A grand celebration of student achievements, cultural performances, and academic excellence at NCE.</p>
+            <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal-up">
+        <div class="news-card">
+          <div class="news-img">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=500&q=80" alt="Workshop"/>
+            <div class="news-date">10 Feb 2025</div>
+          </div>
+          <div class="news-body">
+            <span class="news-tag news-tag-gold">Workshop</span>
+            <h5>National Seminar on Modern Pedagogy</h5>
+            <p>Distinguished educators from across Tamil Nadu gathered to discuss innovative teaching methodologies.</p>
+            <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal-up">
+        <div class="news-card">
+          <div class="news-img">
+            <img src="https://media.istockphoto.com/id/2247725553/photo/happy-indian-gen-z-college-students-with-backpack-and-books-standing-isolated-on-white.webp?a=1&b=1&s=612x612&w=0&k=20&c=QlKy_IEIYcfECAEMShUY3tGzWD22BBjy7h9j3E1ROcg=" alt="Admission"/>
+            <div class="news-date">01 Jul 2026</div>
+          </div>
+          <div class="news-body">
+            <span class="news-tag news-tag-green">Admission</span>
+            <h5>Admissions Open for 2026–27 Batch</h5>
+            <p>Applications are now being accepted for B.Ed and M.Ed programs. Apply now for limited seats.</p>
+            <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section-pad bg-light-section">
+  <div class="container">
+    <div class="text-center mb-5 reveal-up">
+      <div class="section-eyebrow">Get In Touch</div>
+      <h2 class="section-title">Contact <em>Us</em></h2>
+    </div>
+    <div class="row g-5">
+      <div class="col-lg-5 reveal-left">
+        <div class="contact-info">
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h6>Address</h6>
+              <p>National College of Education,<br/>Ayyamputhur Singiripatti, Kolathur,<br/>Mettur Tk, Salem Dt – 636303, Tamil Nadu</p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h6>Phone</h6>
+              <p><a href="tel:+919865882049">+91 98658 82049</a><br/>
+              <a href="tel:+919500369166">+91 95003 69166</a></p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-user-plus"></i></div>
+            <div>
+              <h6>Admission Enquiry</h6>
+              <p><a href="tel:+918508612602">+91 85086 12602</a><br/>
+              <a href="tel:+919943910835">+91 99439 10835</a></p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h6>Email</h6>
+              <p><a href="mailto:nationalcollege2016@gmail.com">nationalcollege2016@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h6>Office Hours</h6>
+              <p>Monday – Saturday: 9:00 AM – 5:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal-right">
+        <div class="contact-form-card">
+          <div class="row g-3">
+            <div class="col-md-6"><input type="text" class="cf-input" placeholder="Your Name"/></div>
+            <div class="col-md-6"><input type="email" class="cf-input" placeholder="Email Address"/></div>
+            <div class="col-md-6"><input type="tel" class="cf-input" placeholder="Phone Number"/></div>
+            <div class="col-md-6">
+              <select class="cf-input">
+                <option>Select Subject</option>
+                <option>Admission Enquiry</option>
+                <option>B.Ed Program</option>
+                <option>M.Ed Program</option>
+                <option>General Query</option>
+              </select>
+            </div>
+            <div class="col-12"><textarea class="cf-input cf-textarea" placeholder="Your Message" rows="4"></textarea></div>
+            <div class="col-12"><button class="btn btn-cf-submit">Send Message <i class="fas fa-paper-plane ms-2"></i></button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="map-wrapper mt-5 reveal-up">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3907.3!2d78.16!3d11.58!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDM0JzQ4LjAiTiA3OMKwMDknMzYuMCJF!5e0!3m2!1sen!2sin!4v1234567890" allowfullscreen="" loading="lazy" title="NCE Location"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">
+            <img src="https://www.nationalbedcollege.in/images/logo.png" alt="NCE Logo" class="footer-logo" onerror="this.outerHTML='<div class=footer-logo-fb>NCE</div>'"/>
+            <p>National College of Education is a premier institution shaping passionate individuals into inspired educators since 2016.</p>
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6 class="footer-heading">Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#faculty">Faculty</a></li>
+            <li><a href="#infrastructure">Infrastructure</a></li>
+            <li><a href="#placement">Placements</a></li>
+            <li><a href="#news">News</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6 class="footer-heading">Programs</h6>
+          <ul class="footer-links">
+            <li><a href="#courses">B.Ed Program</a></li>
+            <li><a href="#courses">M.Ed Program</a></li>
+            <li><a href="#">Syllabus</a></li>
+            <li><a href="#">Examinations</a></li>
+            <li><a href="#">Results</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h6 class="footer-heading">Contact Details</h6>
+          <div class="footer-contact">
+            <p><i class="fas fa-map-marker-alt"></i> Ayyamputhur Singiripatti, Kolathur, Mettur Tk, Salem Dt – 636303, Tamil Nadu</p>
+            <p><i class="fas fa-phone"></i><span class="fc-numbers"><a href="tel:+919865882049">+91 98658 82049</a><a href="tel:+919500369166">+91 95003 69166</a></span></p>
+            <p><i class="fas fa-user-plus"></i><span class="fc-numbers"><span style="color:rgba(255,255,255,.55);">Admissions:</span><a href="tel:+918508612602">+91 85086 12602</a><a href="tel:+919943910835">+91 99439 10835</a></span></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:nationalcollege2016@gmail.com">nationalcollege2016@gmail.com</a></p>
+            <p><i class="fas fa-globe"></i> www.nationalbedcollege.in</p>
+          </div>
+          <div class="footer-certs mt-3">
+            <span class="fcert"><i class="fas fa-check-circle"></i> NCTE Approved</span>
+            <span class="fcert"><i class="fas fa-check-circle"></i> TNTEU Affiliated</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p>© 2026 National College of Education. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+  <a href="#">Privacy Policy</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="#">Terms of Use</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="#">Sitemap</a>
+</div>
+<div class="col-12 text-center mt-2" style="font-size:0.82rem; color:#aaa;">
+  Designed &amp; Developed by 
+  <a href="https://galvatronixtechnologies.in" target="_blank" rel="noopener noreferrer" 
+     style="color:#C9A84C; font-weight:600; text-decoration:none;"
+     onmouseover="this.style.textDecoration='underline'" 
+     onmouseout="this.style.textDecoration='none'">
+    Galvatronix Technologies
+  </a>
+</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<a href="https://wa.me/919865882049?text=I%20am%20interested%20in%20admission%20at%20National%20College%20of%20Education" class="float-whatsapp" target="_blank" title="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+  <span class="float-pulse"></span>
+</a>
+<a href="#admission" class="float-apply" title="Apply Now">Apply Now</a>
+<button id="backToTop" title="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
